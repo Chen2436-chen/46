@@ -51,8 +51,8 @@ services:
     ports:
       - "3306:3306"
     environment:
-      MYSQL_ROOT_PASSWORD: ${MYSQL_PASSWORD}
-      MYSQL_DATABASE: "django-vue3-admin"
+      MYSQL_ROOT_PASSWORD: 'root' 
+      MYSQL_DATABASE: "django_vue3_admin"
       TZ: Asia/Shanghai
     command:
       --wait_timeout=31536000
